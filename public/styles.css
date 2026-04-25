@@ -1,0 +1,285 @@
+:root {
+  --bg: #f4f1ea;
+  --surface: #fffdf8;
+  --surface-strong: #f3e2c4;
+  --text: #1f1b16;
+  --muted: #645c51;
+  --accent: #006d77;
+  --accent-strong: #004f56;
+  --ok: #2f7d32;
+  --border: #dcc9a7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Verdana", sans-serif;
+  background: radial-gradient(circle at top, #fef6e4 10%, var(--bg) 70%);
+  color: var(--text);
+}
+
+.shell {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.shell-wide {
+  width: min(1900px, calc(100% - 16px));
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 20px rgba(46, 35, 17, 0.08);
+}
+
+.hidden {
+  display: none;
+}
+
+.stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+input {
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 0.7rem;
+  font-size: 1rem;
+}
+
+button,
+.ghost-button {
+  appearance: none;
+  border: none;
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  text-align: center;
+}
+
+button:hover,
+.ghost-button:hover {
+  background: var(--accent-strong);
+}
+
+.answers {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.answer {
+  border: 2px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  text-align: left;
+}
+
+.answer.selected {
+  border-color: var(--ok);
+  background: #e8f8e9;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--muted);
+}
+
+.navigation {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.submit-button {
+  margin-top: 0.75rem;
+  width: 100%;
+  background: #a03c00;
+}
+
+.submit-button:hover {
+  background: #7f2f00;
+}
+
+.status {
+  color: var(--muted);
+  min-height: 1.5rem;
+}
+
+.answer-list {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 0.5rem;
+}
+
+.answer-row {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.65rem;
+  background: #fff;
+}
+
+.answer-choice {
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  padding: 0.7rem 0.4rem;
+}
+
+.leaderboard-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.leaderboard-sidebar,
+.leaderboard-card {
+  min-width: 0;
+}
+
+.leaderboard-sidebar h2 {
+  margin-top: 0;
+}
+
+.leaderboard-sidebar p {
+  margin: 0 0 0.75rem;
+}
+
+.leaderboard-table-wrap {
+  overflow-x: auto;
+}
+
+@media (min-width: 900px) {
+  .leaderboard-layout {
+    grid-template-columns: 420px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .leaderboard-sidebar {
+    position: sticky;
+    top: 1rem;
+  }
+
+  .leaderboard-sidebar,
+  .leaderboard-card {
+    border-radius: 18px;
+  }
+
+  .leaderboard-card {
+    padding: 1.5rem;
+  }
+
+  .leaderboard-sidebar {
+    padding: 1.5rem;
+  }
+
+  .leaderboard-sidebar h2,
+  .leaderboard-card h2 {
+    font-size: 1.8rem;
+  }
+
+  .leaderboard-sidebar p,
+  .leaderboard-sidebar a,
+  .leaderboard-sidebar button {
+    font-size: 1.2rem;
+  }
+
+  .leaderboard-card table {
+    font-size: 1.28rem;
+  }
+
+  .leaderboard-card th,
+  .leaderboard-card td {
+    padding: 1.15rem 0.9rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .shell-wide {
+    padding: 0.6rem;
+  }
+
+  .page-header h1 {
+    font-size: 2.9rem;
+  }
+
+  .leaderboard-card table {
+    font-size: 1.38rem;
+  }
+
+  .leaderboard-card th,
+  .leaderboard-card td {
+    padding: 1.25rem 1rem;
+  }
+}
+
+@media (min-width: 1700px) {
+  .leaderboard-sidebar p,
+  .leaderboard-sidebar a,
+  .leaderboard-sidebar button {
+    font-size: 1.28rem;
+  }
+
+  .leaderboard-card table {
+    font-size: 1.5rem;
+  }
+
+  .leaderboard-card th,
+  .leaderboard-card td {
+    padding: 1.4rem 1.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-actions {
+    width: 100%;
+  }
+
+  .navigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}

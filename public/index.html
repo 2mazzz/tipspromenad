@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tipspromenad</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="page-header">
+        <h1>Tipspromenad</h1>
+        <a class="ghost-button" href="/leaderboard.html">Leaderboard</a>
+      </header>
+
+      <section id="startView" class="card">
+        <h2>Välkommen</h2>
+        <p>Skriv ditt namn för att börja. Om du kommer tillbaka fortsätter du där du var.</p>
+        <form id="startForm" class="stack">
+          <label for="nameInput">Namn</label>
+          <input id="nameInput" name="name" autocomplete="name" maxlength="40" required />
+          <button type="submit">Starta</button>
+        </form>
+      </section>
+
+      <section id="quizView" class="card hidden">
+        <div class="meta-row">
+          <p id="playerName"></p>
+          <p id="progressText"></p>
+        </div>
+        <h2 id="questionTitle"></h2>
+        <div id="answers" class="answers"></div>
+        <div class="navigation">
+          <button id="prevBtn" type="button">Föregående</button>
+          <button id="nextBtn" type="button">Nästa</button>
+        </div>
+        <button id="submitBtn" class="submit-button" type="button">Lämna in</button>
+      </section>
+
+      <p id="statusText" class="status"></p>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>"Resultat tipspromenad"</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell shell-wide">
+      <header class="page-header">
+        <h1>Resultat tipspromenad</h1>
+        <div class="header-actions">
+          <button id="toggleDeltaBtn" class="ghost-button" type="button">Visa delta</button>
+          <a class="ghost-button" href="/">Till frågor</a>
+        </div>
+      </header>
+      <section class="leaderboard-layout">
+        <aside class="card leaderboard-sidebar">
+          <h2>Tipspromenad</h2>
+          <p><strong>Anslut till Wifi:</strong> Johanna30</p>
+          <p><strong>Lösenord:</strong> Johanna1996</p>
+          <p>
+            <strong>Gå till hemsidan:</strong>
+            <a href="http://192.168.50.145:3000" target="_blank" rel="noreferrer">http://192.168.50.145:3000</a>
+          </p>
+          <p id="keyStatus" class="status"></p>
+        </aside>
+
+        <section class="card leaderboard-card">
+          <div class="leaderboard-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Placering</th>
+                  <th>Namn</th>
+                  <th>Poäng</th>
+                  <th>Besvarade</th>
+                  <th>Utslagsfråga</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboardBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="/leaderboard.js"></script>
+  </body>
+</html>
