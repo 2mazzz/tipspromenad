@@ -183,6 +183,19 @@ td {
   margin: 0 0 0.75rem;
 }
 
+.qr-block {
+  margin-top: 1rem;
+}
+
+.qr-image {
+  display: block;
+  width: min(100%, 280px);
+  height: auto;
+  border-radius: 12px;
+  background: white;
+  padding: 0.4rem;
+}
+
 .leaderboard-table-wrap {
   overflow-x: auto;
 }
